@@ -73,9 +73,9 @@ document.addEventListener("DOMContentLoaded", () => {
             id: 8,
             title: 'Campanha MimoVet - Primavera',
             category: 'Criação de Imagens',
-            image: 'assets/CAMPANHAMIMOVET.jpg',
+            image: 'assets/mimovet.jpg',
             description: 'Campanha promocional para MimoVet com tema de primavera e foco em animais de estimação.',
-            gallery: ['assets/CAMPANHAMIMOVET.jpg']
+            gallery: ['assets/mimovet.jpg']
         },
         {
             id: 9,
