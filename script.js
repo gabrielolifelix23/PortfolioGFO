@@ -4,25 +4,25 @@ document.addEventListener("DOMContentLoaded", () => {
             id: 1,
             title: 'Beats Solo 4 - Apple',
             category: 'Criação de Imagens',
-            image: 'assets/FONEDEOUVIDOAPPLE.jpg',
+            image: 'assets/fonedeouvidapple.jpg',
             description: 'Design promocional para fones de ouvido Beats Solo 4 da Apple com estilo moderno e minimalista.',
-            gallery: ['assets/FONEDEOUVIDOAPPLE.jpg']
+            gallery: ['assets/fonedeouvidapple.jpg']
         },
         {
             id: 2,
             title: 'Burger das Galáxias',
             category: 'Criação de Imagens',
-            image: 'assets/HAMBURGUERDASGALÁXIAS.jpg',
+            image: 'assets/hamburguerdasgaláxias.jpg',
             description: 'Conceito criativo futurista para hamburguer com tema espacial e cores vibrantes.',
-            gallery: ['assets/HAMBURGUERDASGALÁXIAS.jpg']
+            gallery: ['assets/hamburguerdasgaláxias.jpg']
         },
         {
             id: 3,
             title: 'Café 3 Corações',
             category: 'Criação de Imagens',
-            image: 'assets/CAFÉCASARIO.jpg',
+            image: 'assets/cafécasario.jpg',
             description: 'Fotografia de produto profissional para embalagem de café extraforte.',
-            gallery: ['assets/CAFÉCASARIO.jpg']
+            gallery: ['assets/cafécasario.jpg']
         },
         {
             id: 4,
@@ -36,37 +36,37 @@ document.addEventListener("DOMContentLoaded", () => {
             id: 5,
             title: 'Arte Conceitual Sharpe',
             category: 'Criação de Imagens',
-            image: 'assets/Prancheta11.jpg',
+            image: 'assets/prancheta11.jpg',
             description: 'Arte conceitual experimental com cores vibrantes e elementos abstratos.',
-            gallery: ['assets/Prancheta11.jpg']
+            gallery: ['assets/prancheta11.jpg']
         },
         {
             id: 6,
             title: 'Virtus Artigos Católicos - Identidade Visual Completa',
             category: 'Identidade Visual',
-            image: 'assets/Prancheta4.png',
+            image: 'assets/prancheta4.png',
             description: 'Criação de identidade visual completa para Virtus Artigos Católicos, incluindo cartão de visita, boné, carimbo, sacola, caixas, sacola de papel, placa e painel publicitário.',
             gallery: [
-                'assets/Prancheta4.png',
-                'assets/Prancheta2.jpg',
-                'assets/Prancheta6.jpg',
-                'assets/Prancheta7.jpg',
-                'assets/Prancheta5.jpg',
-                'assets/Prancheta8.jpg',
-                'assets/Prancheta10.jpg',
-                'assets/PAINELVIRTUS.jpg'
+                'assets/prancheta4.png',
+                'assets/prancheta2.jpg',
+                'assets/prancheta6.jpg',
+                'assets/prancheta7.jpg',
+                'assets/prancheta5.jpg',
+                'assets/prancheta8.jpg',
+                'assets/prancheta10.jpg',
+                'assets/painelvirtus.jpg'
             ]
         },
         {
             id: 7,
             title: 'The Line Sports - Identidade Visual Completa',
             category: 'Identidade Visual',
-            image: 'assets/THE-LINE-SPORTS_01.jpg',
+            image: 'assets/the-line-sports_01.jpg',
             description: 'Criação de identidade visual completa para The Line Sports, incluindo sacola, tag, embalagem e materiais promocionais.',
             gallery: [
-                'assets/THE-LINE-SPORTS_01.jpg',
-                'assets/THE-LINE-SPORTS_03.jpg',
-                'assets/THE-LINE-SPORTS_05.jpg'
+                'assets/the-line-sports_01.jpg',
+                'assets/the-line-sports_03.jpg',
+                'assets/the-line-sports_05.jpg'
             ]
         },
         {
@@ -81,17 +81,17 @@ document.addEventListener("DOMContentLoaded", () => {
             id: 9,
             title: 'Academia Power Fitness - Mensalidade',
             category: 'Criação de Imagens',
-            image: 'assets/Prancheta9.png',
+            image: 'assets/prancheta9.png',
             description: 'Design promocional para academia Power Fitness com oferta especial de mensalidade.',
-            gallery: ['assets/Prancheta9.png']
+            gallery: ['assets/prancheta9.png']
         },
         {
             id: 10,
             title: 'Academia Power Fitness - Transforme seu corpo',
             category: 'Criação de Imagens',
-            image: 'assets/Prancheta1.jpg',
+            image: 'assets/prancheta1.jpg',
             description: 'Design promocional para academia Power Fitness com foco em transformação corporal.',
-            gallery: ['assets/Prancheta1.jpg']
+            gallery: ['assets/prancheta1.jpg']
         }
     ];
 
@@ -323,3 +323,4 @@ document.addEventListener("DOMContentLoaded", () => {
         imageObserver.observe(img);
     });
 });
+
