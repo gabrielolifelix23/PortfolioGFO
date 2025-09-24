@@ -4,25 +4,25 @@ document.addEventListener("DOMContentLoaded", () => {
             id: 1,
             title: 'Beats Solo 4 - Apple',
             category: 'Criação de Imagens',
-            image: 'assets/fonedeouvidapple.jpg',
+            image: 'assets/fonedeouvidoapple.jpg',
             description: 'Design promocional para fones de ouvido Beats Solo 4 da Apple com estilo moderno e minimalista.',
-            gallery: ['assets/fonedeouvidapple.jpg']
+            gallery: ['assets/fonedeouvidoapple.jpg']
         },
         {
             id: 2,
             title: 'Burger das Galáxias',
             category: 'Criação de Imagens',
-            image: 'assets/hamburguerdasgaláxias.jpg',
+            image: 'assets/hamburguerdasgalaxias.jpg',
             description: 'Conceito criativo futurista para hamburguer com tema espacial e cores vibrantes.',
-            gallery: ['assets/hamburguerdasgaláxias.jpg']
+            gallery: ['assets/hamburguerdasgalaxias.jpg']
         },
         {
             id: 3,
             title: 'Café 3 Corações',
             category: 'Criação de Imagens',
-            image: 'assets/cafécasario.jpg',
+            image: 'assets/cafecasario.jpg',
             description: 'Fotografia de produto profissional para embalagem de café extraforte.',
-            gallery: ['assets/cafécasario.jpg']
+            gallery: ['assets/cafecasario.jpg']
         },
         {
             id: 4,
